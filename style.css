@@ -1,0 +1,292 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  color: white;
+  /* font-family: Arial, Helvetica, sans-serif;
+    removed from here as it will not allow inhert
+    and to change the big element color you can't
+    you have to change the inner child elements
+    so moved to the body and will be inherted */
+}
+:root {
+  --mainGreenColor: #056a05;
+  --mainLinearColor: linear-gradient(145deg, #056a05, #27ae60);
+  --mainBlackOpacity: rgb(0, 0, 0, 0.2);
+}
+@font-face {
+  font-family: "Orbitron";
+  src: url("fonts/Orbitron-VariableFont_wght.ttf");
+}
+
+body {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url("imgs/1.gif");
+  background-size: contain;
+  background-size: 100% 100%; /*for stretch*/
+  background-attachment: fixed;
+  font-family: Arial, Helvetica, sans-serif;
+  flex-direction: column;
+}
+
+.container .header-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-transform: uppercase;
+  font-family: "Orbitron", Arial, Helvetica, sans-serif;
+  font-style: italic;
+  font-weight: bold;
+}
+.container .header-title .header-1 {
+  font-size: 1.5rem;
+  text-shadow: 0 2px 4px #1e1e1e;
+}
+.container .header-title .header-2 {
+  color: var(--mainGreenColor);
+  font-size: 2.5rem;
+  text-shadow: 0px 0px 5px white;
+  transition-duration: 1s;
+}
+.background-switcher {
+  display: flex;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  margin: 1rem;
+  font-family: "Orbitron", Arial, Helvetica, sans-serif;
+}
+.background-switcher .left-button,
+.background-switcher .right-button {
+  margin: 0.5rem;
+  background-color: var(--mainGreenColor);
+  border-radius: 50%;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+.background-switcher .left-button:hover,
+.background-switcher .right-button:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+.buttons-container {
+  border: 1px solid var(--mainGreenColor);
+  border-radius: 1rem;
+  margin: 1rem;
+  font-family: "Orbitron", Arial, Helvetica, sans-serif;
+  text-align: center;
+  font-size: 1.1rem;
+  background-color: var(--mainBlackOpacity);
+}
+.main-hr {
+  border: 1px solid var(--mainGreenColor);
+}
+.section-container-1 .button-word,
+.section-container-2 .button-word,
+.section-container-3 .button-word {
+  text-shadow: 0 2px 10px #1e1e1e;
+  margin: 0.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section-container-1 .button-word::before,
+.section-container-1 .button-word::after,
+.section-container-2 .button-word::before,
+.section-container-2 .button-word::after,
+.section-container-3 .button-word::before,
+.section-container-3 .button-word::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid white;
+  margin: 0 1rem;
+}
+.radio-buttons-language-box,
+.radio-buttons-level-box,
+.radio-buttons-level-pc-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: 1rem;
+}
+.radio-buttons-language-box label,
+.radio-buttons-level-box label,
+.radio-buttons-level-pc-box label {
+  padding: 0.5rem 1rem;
+  background: var(--mainLinearColor);
+  border-radius: 1rem;
+  border: 2px solid var(--mainGreenColor);
+  cursor: pointer;
+  transform: skew(-5deg);
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 0;
+  margin: 0.2rem;
+}
+.radio-buttons-language-box label {
+  width: 40%;
+}
+.radio-buttons-language-box label input[type="radio"],
+.radio-buttons-level-box label input[type="radio"],
+.radio-buttons-level-pc-box label input[type="radio"] {
+  margin: 0.5rem;
+  outline: none;
+  accent-color: var(--mainGreenColor);
+  background-color: gray;
+  transform: scale(1.3);
+}
+.radio-buttons-language-box label:has(input[type="radio"]:checked),
+.radio-buttons-level-box label:has(input[type="radio"]:checked),
+.radio-buttons-level-pc-box label:has(input[type="radio"]:checked) {
+  border-color: white;
+  transition: 0.5s;
+}
+.section-container-2 .custom-sentence {
+  width: 90%;
+  border-radius: 1rem;
+  font-size: 1.1rem;
+  color: var(--mainGreenColor);
+  padding: 1rem;
+  margin: 1rem;
+  margin-top: 0;
+  background-color: rgb(215, 218, 215);
+  border: 3px solid var(--mainGreenColor);
+  display: none;
+  resize: none;
+}
+.section-container-4 button {
+  background: var(--mainLinearColor);
+  width: 90%;
+  font-size: 1.3rem;
+  padding: 0.5rem;
+  border: 2px solid var(--mainGreenColor);
+  border-radius: 1rem;
+  cursor: pointer;
+  font-family: "Orbitron", Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.section-container-4 button:hover {
+  background: linear-gradient(-145deg, #056a05, #27ae60);
+}
+
+.test-container {
+  border-radius: 1rem;
+  font-size: 1.5rem;
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(215, 218, 215);
+}
+.test-container .text-layer {
+  width: 100%;
+  border-radius: 1rem;
+  color: transparent;
+  font-size: 1.5rem;
+  padding: 1rem;
+  border: 3px solid var(--mainGreenColor);
+  resize: none;
+  font-family:
+    "Roboto Mono", "Courier New", monospace; /*arail didn't work becuase of letters having 2 spaces*/
+  font-weight: bold;
+  z-index: 1;
+  background-color: transparent;
+  letter-spacing: 2px;
+  caret-color: transparent;
+}
+#fixed-placeholder,
+#fixed-placeholder2 {
+  width: 100%;
+  border-radius: 1rem;
+  color: gray;
+  font-size: 1.5rem;
+  padding: 1.175rem;
+  background: none;
+  border: none;
+  position: absolute;
+  display: disabled;
+  pointer-events: none;
+  font-weight: bold;
+}
+
+#fixed-placeholder .letter,
+#fixed-placeholder2 .letter-pc {
+  color: gray;
+}
+
+.container-3,
+.container-3-pc {
+  border: 1px solid var(--mainGreenColor);
+  border-radius: 1rem;
+  margin: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--mainBlackOpacity);
+  width: 70%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  display: none;
+}
+
+.text-conainer-header {
+  font-size: 1.2rem;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  font-family: "Orbitron", Arial, Helvetica, sans-serif;
+}
+
+.back-button,
+.restart-button {
+  cursor: pointer;
+  transition: 0.2s;
+}
+.back-button:hover,
+.restart-button:hover {
+  transform: scale(1.2);
+}
+
+.winner,
+.result {
+  font-size: 1.1rem;
+  padding: 2px;
+  display: flex;
+  justify-content: space-around;
+  font-family: "Orbitron", Arial, Helvetica, sans-serif;
+  align-items: center;
+  display: none;
+}
+.winner::before,
+.winner::after,
+.result::before,
+.result::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid rgb(215, 218, 215);
+  margin: 0 1rem;
+}
+
+.sound-control {
+  display: flex;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  margin: 1rem;
+  font-family: "Orbitron", Arial, Helvetica, sans-serif;
+  background-color: var(--mainGreenColor);
+  border-radius: 50%;
+  padding: 7px 12px;
+}
+.sound-control:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+.sound-control img {
+  filter: brightness(0) invert(1);/*switch to white*/
+}

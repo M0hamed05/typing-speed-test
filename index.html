@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header-title">
+        <h1 class="header-1">welcome to</h1>
+        <h1 class="header-2">typing speed test</h1>
+      </div>
+
+      <div class="background-switcher">
+        <div class="left-button">&lt;</div>
+        <div class="right-button">&gt;</div>
+      </div>
+      <div class="sound-control">
+        <img src="imgs/volume-up.svg" alt="enable sound" class="volume-image"/>
+      </div>
+
+      <div class="container-2">
+        <!-- Buttons -->
+        <div class="buttons-container">
+          <!-- Language -->
+          <div class="section-container-1">
+            <div class="button-word">Language</div>
+            <div class="radio-buttons-language-box">
+              <label
+                ><input
+                  type="radio"
+                  name="language"
+                  class="ar-radio"
+                />عربي</label
+              >
+              <label
+                ><input
+                  type="radio"
+                  name="language"
+                  checked
+                  class="en-radio"
+                />English</label
+              >
+            </div>
+          </div>
+          <!-- Level -->
+          <div class="section-container-2">
+            <div class="button-word">Level</div>
+            <div class="radio-buttons-level-box">
+              <label
+                ><input
+                  type="radio"
+                  name="level"
+                  class="easy-radio"
+                  checked
+                />Easy</label
+              >
+              <label
+                ><input
+                  type="radio"
+                  name="level"
+                  class="medium-radio"
+                />Medium</label
+              >
+              <label
+                ><input
+                  type="radio"
+                  name="level"
+                  class="hard-radio"
+                />Hard</label
+              >
+              <label
+                ><input
+                  type="radio"
+                  name="level"
+                  class="radio-custom"
+                />Custom</label
+              >
+            </div>
+            <textarea
+              class="custom-sentence"
+              placeholder="Enter your text to test on"
+            ></textarea>
+          </div>
+          <!-- PC -->
+          <div class="section-container-3">
+            <div class="button-word">Play against PC</div>
+            <div class="radio-buttons-level-pc-box">
+              <label
+                ><input
+                  type="radio"
+                  name="levelpc"
+                  class="easy-pc-radio"
+                />Easy</label
+              >
+              <label
+                ><input
+                  type="radio"
+                  name="levelpc"
+                  class="medium-pc-radio"
+                />Medium</label
+              >
+              <label
+                ><input
+                  type="radio"
+                  name="levelpc"
+                  class="hard-pc-radio"
+                />Hard</label
+              >
+              <label
+                ><input
+                  type="radio"
+                  name="levelpc"
+                  checked
+                  class="off-pc"
+                />Off</label
+              >
+            </div>
+          </div>
+          <div class="section-container-4">
+            <button class="start-button">Start</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container-3">
+      <div class="result">The Result</div>
+      <div class="winner">WINNER</div>
+      <div class="text-conainer-header">
+        <span>Time: <span class="timer">0</span>s</span>
+        <span>Speed: <span class="speed">0</span> WPM</span>
+        <span>Accuracy: <span class="accuracy">100</span>%</span>
+        <span class="restart-button">Restart</span>
+        <span class="back-button">Back</span>
+      </div>
+      <div class="test-container">
+        <div id="fixed-placeholder" class="text-layer">
+          This is an example text This is an example text
+        </div>
+        <textarea class="text-layer" rows="4" spellcheck="false"></textarea>
+      </div>
+    </div>
+    <!-- PC container -->
+    <div class="container-3-pc">
+      <div class="winner">WINNER</div>
+      <div class="text-conainer-header">
+        <span>PC</span>
+        <span>Time: <span class="timer-pc">0</span>s</span>
+        <span>Speed: <span class="speed-pc">0</span> WPM</span>
+        <span>Accuracy: <span class="accuracy-pc">100</span>%</span>
+      </div>
+      <div class="test-container">
+        <div id="fixed-placeholder2" class="text-layer">
+          This is an example text This is an example text
+        </div>
+        <textarea class="text-layer" rows="4" spellcheck="false"></textarea>
+      </div>
+    </div>
+    <!-- PC container -->
+    <script src="main.js"></script>
+  </body>
+</html>
