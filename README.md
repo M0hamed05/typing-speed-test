@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/e6898027-7ce1-4e37-b35f-d1a3d5e70274
 ## 🌐 Live Demo
 
 Experience the application directly in your browser:  
-👉 **[Play Speed Typing Challenge Live]( https://m0hamed05.github.io/Typing-Speed-Test/)**
+👉 **[Play Speed Typing Challenge Live]( https://m0hamed05.github.io/typing-speed-test/)**
 
 ---
 
